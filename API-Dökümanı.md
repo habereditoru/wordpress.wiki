@@ -1,0 +1,1 @@
+HaberEditoru.com API dökümanları için http://habereditoru.com/xml-api-entegrasyonu.html 
